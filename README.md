@@ -1,6 +1,6 @@
 # Monte Carlo Simulation - Diabetes Prediction
 
-A machine learning project that applies Monte Carlo simulation techniques to predict diabetes outcomes using the Pima Indians Diabetes dataset.
+A machine learning project that applies Monte Carlo simulation techniques to predict diabetes outcomes using a synthetic Diabetes dataset.
 
 ## Overview
 
